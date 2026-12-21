@@ -1,10 +1,10 @@
-# -----------------------------------------------------------------------------
-# Site settings
-# -----------------------------------------------------------------------------
+title: Shiva Adhikari
+first_name: Shiva
+middle_name:
+last_name: Adhikari
 
-title: blank # the website title (if blank, full name will be used instead)
-first_name: You
-middle_name: R.
+url: https://shibuadhikari.github.io
+baseurl:
 last_name: Name
 contact_note: >
   You can even add a little note about which of these is the best way to reach you.
